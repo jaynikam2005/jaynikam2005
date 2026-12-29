@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="Jayesh Ratilal Nikam — MBA Operations and Supply Chain Management" width="100%" />
+</p>
+
 # Hi, I'm Jayesh Nikam 👋
 
 **MBA Candidate (Operations & Supply Chain Management)** · B.Tech (Computer Engineering)  
